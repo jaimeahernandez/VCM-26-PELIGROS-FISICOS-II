@@ -1,0 +1,97 @@
+<section
+  style="font-family: Georgia, 'Times New Roman', serif; max-width: 1000px; margin: 16px auto;">
+  <div
+    style="background: linear-gradient(145deg, #07192f 0%, #0f2c52 52%, #1a477a 100%); border-radius: 10px; overflow: hidden; box-shadow: 0 12px 28px rgba(7, 25, 47, 0.28); border-top: 6px solid #c9a227; border-bottom: 6px solid #c9a227;">
+    <!-- HEADER ACADÉMICO -->
+    <div
+      style="padding: 32px 24px; border-bottom: 1px solid rgba(201, 162, 39, 0.45); text-align: center;">
+      <div
+        style="display: inline-block; padding: 5px 16px; border: 1px solid #e2be4b; background: rgba(201, 162, 39, 0.14); border-radius: 20px; color: #f3d56b; font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 12px; font-weight: bold; letter-spacing: 2.5px; text-transform: uppercase; margin-bottom: 10px;">
+        <i class="fa fa-university mr-1" aria-hidden="true"></i> Peligros
+        Físicos II</div>
+      <h2
+        style="color: #ffffff; font-family: Georgia, 'Times New Roman', serif; font-size: 28px; margin: 6px 0; font-weight: bold; letter-spacing: 0.6px;">
+        <i class="fa fa-file-pdf-o mr-2" style="color: #e2be4b;"
+          aria-hidden="true"></i> Entrega de la Actividad — Estrés Térmico</h2>
+      <div
+        style="width: 88px; height: 3px; background: #e2be4b; margin: 10px auto; border-radius: 2px;">
+         </div>
+      <div style="color: #dbeafe; font-size: 14px; font-style: italic;">Carga
+        del trabajo en formato PDF</div>
+    </div>
+    <!-- CUERPO -->
+    <div style="background: #f6f3ec; padding: 30px 24px;"><!-- INSTRUCCIONES -->
+      <div
+        style="background: #ffffff; border-left: 5px solid #c9a227; border-top: 1px solid #ece6d5; border-right: 1px solid #ece6d5; border-bottom: 1px solid #ece6d5; padding: 22px 26px; border-radius: 8px; box-shadow: 0 4px 12px rgba(7, 25, 47, 0.06); margin-bottom: 22px;">
+        <h3
+          style="color: #07192f; font-family: Georgia, serif; margin: 0 0 12px 0; font-size: 20px; font-weight: bold;">
+          <i class="fa fa-info-circle mr-1" style="color: #b58c19;"
+            aria-hidden="true"></i> Instrucciones de Entrega</h3>
+        <p
+          style="color: #1e293b; font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 15px; line-height: 1.7; margin: 0; text-align: justify;">
+          Estimado(a) estudiante, ha llegado el momento de consolidar el trabajo
+          desarrollado a lo largo de la actividad de <strong>Estrés
+            Térmico</strong>. A continuación encontrará el espacio destinado
+          para cargar su informe final en formato <strong>PDF</strong>. Le
+          recomendamos revisar cuidadosamente el contenido antes de subirlo,
+          asegurándose de que cumpla con todos los lineamientos académicos y
+          técnicos solicitados por su tutor.</p>
+      </div>
+      <!-- REQUISITOS -->
+      <div
+        style="background: #ffffff; padding: 24px 28px; border-radius: 8px; box-shadow: 0 4px 12px rgba(7, 25, 47, 0.06); margin-bottom: 22px; border-top: 4px solid #0f2c52; border-left: 1px solid #ece6d5; border-right: 1px solid #ece6d5; border-bottom: 1px solid #ece6d5;">
+        <h3
+          style="color: #07192f; font-family: Georgia, serif; margin: 0 0 14px 0; font-size: 19px; font-weight: bold;">
+          <i class="fa fa-check-square-o mr-1" style="color: #b58c19;"
+            aria-hidden="true"></i> Requisitos del Informe</h3>
+        <ul
+          style="color: #1e293b; font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 15px; line-height: 1.85; margin: 0; padding-left: 22px;">
+          <li><strong style="color: #07192f;">Formato:</strong> archivo en PDF
+            (no se aceptan Word, imágenes ni enlaces externos).</li>
+          <li><strong style="color: #07192f;">Portada:</strong> nombre completo,
+            código, asignatura, tutor y fecha de entrega.</li>
+          <li><strong style="color: #07192f;">Contenido:</strong> desarrollo de
+            los 7 ejercicios con procedimientos, cálculos y resultados.</li>
+          <li><strong style="color: #07192f;">Análisis:</strong> interpretación
+            de los resultados y recomendaciones desde el rol del Administrador
+            en SST.</li>
+          <li><strong style="color: #07192f;">Tamaño máximo:</strong> 20 MB.
+          </li>
+          <li><strong style="color: #07192f;">Nombre del archivo:</strong>
+            <em>ApellidoNombre_EstresTermico.pdf</em></li>
+          <li><strong style="color: #07192f;">Citación:</strong> normas APA 7ª
+            edición para fuentes consultadas.</li>
+        </ul>
+      </div>
+      <!-- LLAMADO A LA CARGA EN MOODLE -->
+      <div id="seccion-entrega-moodle"
+        style="background: #fcfbf7; border: 2px dashed #c9a227; border-radius: 8px; padding: 26px 20px; text-align: center;">
+        <i class="fa fa-cloud-upload" aria-hidden="true"
+          style="font-size: 42px; color: #07192f;"></i>
+        <h3
+          style="color: #07192f; font-family: Georgia, serif; margin: 10px 0 6px 0; font-size: 20px; font-weight: bold;">
+          Cargue su trabajo en formato PDF</h3>
+        <p
+          style="color: #334155; font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 15px; line-height: 1.6; margin: 0 0 16px 0;">
+          Use el botón <strong>“Agregar entrega”</strong> de Moodle ubicado en
+          la parte inferior de esta actividad para subir su archivo
+          <strong>PDF</strong>.</p>
+        <a style="display: inline-block; background: linear-gradient(135deg, #07192f 0%, #1a477a 100%); color: #f3d56b; border: 2px solid #c9a227; padding: 11px 26px; border-radius: 6px; font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 14px; font-weight: bold; text-decoration: none; letter-spacing: 0.5px; box-shadow: 0 4px 10px rgba(7, 25, 47, 0.2);"
+          href="https://aulasvirtuales.unicamacho.edu.co/mod/assign/view.php?id=1637937">
+          <i class="fa fa-arrow-down mr-1" aria-hidden="true"></i> Ir a las
+          indicaciones de entrega </a>
+        <p
+          style="color: #64748b; font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 13px; font-style: italic; margin: 14px 0 0 0;">
+          Recuerde pulsar <strong>"Guardar cambios"</strong> y <strong>"Enviar
+            tarea"</strong> para completar su entrega.</p>
+      </div>
+    </div>
+    <!-- FOOTER -->
+    <div
+      style="background: #07192f; color: #e2e8f0; padding: 16px 24px; text-align: center; font-family: Georgia, serif; font-style: italic; font-size: 14px; border-top: 3px solid #c9a227;">
+      <i class="fa fa-graduation-cap mr-1" style="color: #f3d56b;"
+        aria-hidden="true"></i> "La excelencia académica se demuestra en cada
+      entrega."  ·  <span style="color: #f3d56b; font-style: normal;">Peligros
+        Físicos II</span></div>
+  </div>
+</section>
