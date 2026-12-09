@@ -1,1 +1,64 @@
-
+<section
+  style="font-family: 'Helvetica Neue', Arial, sans-serif; margin: 16px auto; max-width: 1140px;">
+  <div class="container-fluid px-2 px-md-4 py-4"
+    style="background: linear-gradient(145deg, #07192f 0%, #0f2c52 52%, #1a477a 100%); border-top: 6px solid #c9a227; border-bottom: 6px solid #c9a227; border-radius: 10px; box-shadow: 0 12px 28px rgba(7, 25, 47, 0.32);">
+    <div class="row justify-content-center m-0">
+      <div class="col-12 col-lg-11"><!-- Encabezado académico -->
+        <div class="p-4 mb-3 text-center"
+          style="background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(201, 162, 39, 0.45); border-radius: 10px; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);">
+          <div
+            style="display: inline-block; padding: 6px 18px; border: 1px solid #e2be4b; background: rgba(201, 162, 39, 0.12); border-radius: 30px; color: #f3d56b; font-size: 0.78rem; font-weight: bold; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 14px;">
+            <i class="fa fa-flask mr-1" aria-hidden="true"></i> Peligros Físicos
+            II</div>
+          <h2
+            style="font-family: Georgia, 'Times New Roman', serif; color: #ffffff; font-weight: bold; letter-spacing: 0.8px; margin: 0 0 6px 0; font-size: 1.75rem;">
+            Ejercicios Prácticos — Estrés Térmico</h2>
+          <div
+            style="width: 96px; height: 3px; background: #e2be4b; margin: 12px auto; border-radius: 2px;">
+             </div>
+          <p
+            style="color: #dbeafe; font-style: italic; margin: 0; font-size: 1rem;">
+            Aplicación de conceptos, cálculos y análisis de casos</p>
+        </div>
+        <!-- Instrucciones -->
+        <div class="p-3 p-md-4 mb-3"
+          style="background: #fdfaf3; border: 1px solid rgba(201, 162, 39, 0.35); border-left: 5px solid #c9a227; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);">
+          <p
+            style="margin: 0; color: #0b2545; font-size: 0.99rem; line-height: 1.62; text-align: justify;">
+            <i class="fa fa-book mr-1" style="color: #b58c19;"
+              aria-hidden="true"></i> <strong
+              style="color: #07192f;">Instrucciones:</strong> desarrolle la
+            siguiente actividad interactiva en grupos de 3 estudiantes como
+            máximo. Utilice los recursos audiovisuales y las fórmulas
+            suministradas por su tutor. Al finalizar todos los ejercicios, se
+            habilitará el acceso para cargar el trabajo.</p>
+        </div>
+        <!-- Contenedor del recurso Genially -->
+        <div
+          style="background: #ffffff; padding: 14px; border-radius: 10px; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35); border: 1px solid rgba(201, 162, 39, 0.4);">
+          <div style="width: 100%;">
+            <div
+              style="position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0; overflow: hidden; border-radius: 6px; background: #07192f;">
+              <iframe
+                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
+                title="Estrés Térmico — Ejercicios"
+                src="https://view.genially.com/66f20dd3e448266ec8b0256f"
+                width="1200" height="675" scrolling="yes"
+                allowfullscreen="allowfullscreen"></iframe></div>
+          </div>
+          <p
+            style="margin: 10px 4px 2px; font-size: 0.83rem; color: #475569; text-align: right; font-style: italic;">
+            <i class="fa fa-mouse-pointer mr-1" style="color: #b58c19;"
+              aria-hidden="true"></i> Interactúe con cada elemento del recurso
+            para avanzar.</p>
+        </div>
+        <!-- Pie académico -->
+        <div class="text-center mt-3 p-2" style="color: #e2e8f0;"><small
+            style="letter-spacing: 2px; text-transform: uppercase; font-size: 0.76rem;">
+            <i class="fa fa-graduation-cap mr-1" style="color: #e2be4b;"
+              aria-hidden="true"></i> Seguridad y Salud en el Trabajo ·  Unidad
+            Académica </small></div>
+      </div>
+    </div>
+  </div>
+</section>
