@@ -1,0 +1,279 @@
+<!-- CONTENEDOR PRINCIPAL - RÚBRICA DE EVALUACIÓN: TD-E3 INTERVENCIÓN EN ILUMINACIÓN (MOODLE) -->
+<section
+  style="font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #2d3748; width: 100%;">
+  <div class="container my-3 py-md-4"
+    style="max-width: 1160px; margin: 0 auto;">
+    <!-- ENCABEZADO ACADÉMICO INSTITUCIONAL -->
+    <div class="card shadow-lg border-0 mb-4"
+      style="background: linear-gradient(135deg, #002d5a 0%, #1e3a8a 100%); border-radius: 12px; overflow: hidden;">
+      <div class="card-body p-4 p-md-5 text-white">
+        <div
+          class="d-flex align-items-center justify-content-between flex-wrap mb-2">
+          <span class="badge badge-warning text-dark font-weight-bold px-3 py-1"
+            style="background-color: #ffc107 !important; color: #0f172a !important; font-size: 0.78rem; letter-spacing: 0.8px; text-transform: uppercase; border-radius: 4px;">
+            <i class="fa fa-check-square-o mr-1"></i> Peligros Físicos II •
+            Rúbrica de Evaluación (TD-E3) </span> <span
+            class="small opacity-75 font-weight-bold"
+            style="letter-spacing: 1px; font-size: 0.75rem;"> UNICAMACHO • SST
+          </span></div>
+        <h2 class="font-weight-bold mb-2 text-white"
+          style="font-size: 1.65rem; letter-spacing: -0.3px;">Rúbrica de
+          Evaluación: TD-E3 Intervención en Iluminación (Método de la
+          Cuadrícula)</h2>
+        <p class="mb-0 text-white-50"
+          style="font-size: 0.98rem; line-height: 1.5;">Evaluación de RAA1, RAA2
+          y RAA3 mediante informe, cálculos y tabla (50 %) y sustentación
+          técnica (50 %).</p>
+      </div>
+    </div>
+    <!-- TARJETA PRINCIPAL DE CONTENIDO -->
+    <div class="card shadow rounded border-0"
+      style="background: #ffffff; border-radius: 14px; overflow: hidden; border: 1px solid #e2e8f0 !important;">
+      <div class="card-body p-4 p-lg-5" style="text-align: justify;">
+        <!-- RESULTADOS DE APRENDIZAJE Y PONDERACIÓN -->
+        <div class="row mb-4">
+          <div class="col-12 col-lg-7 mb-3 mb-lg-0">
+            <div class="p-4 h-100 rounded"
+              style="background-color: #f8fafc; border-left: 5px solid #002d5a;">
+              <h4 class="font-weight-bold mb-3"
+                style="color: #002d5a; font-size: 1.12rem;"><i
+                  class="fa fa-bullseye mr-2" style="color: #002d5a;"></i>
+                Resultados de Aprendizaje (RAA)</h4>
+              <ul class="mb-0"
+                style="font-size: 0.96rem; line-height: 1.75; color: #334155; padding-left: 20px;">
+                <li class="mb-2"><strong>RAA1:</strong> Analiza los efectos de
+                  los agentes Físicos (Temperaturas Extremas - Iluminación -
+                  Radiaciones) sobre los trabajadores, para identificar áreas de
+                  intervención y protección en el entorno laboral.</li>
+                <li class="mb-2"><strong>RAA2:</strong> Evalúa el nivel de
+                  riesgo asociado a la exposición al peligro Físico
+                  (Temperaturas Extremas - Iluminación - Radiaciones) en las
+                  empresas, utilizando metodologías reconocidas con la finalidad
+                  de mitigar el mismo.</li>
+                <li class="mb-0"><strong>RAA3:</strong> Formula medidas de
+                  control y mitigación del riesgo en la fuente, el medio y la
+                  persona, utilizando las diferentes metodologías existentes y
+                  las mejores prácticas empresariales para prevenir accidentes
+                  de trabajo y enfermedades laborales.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-12 col-lg-5">
+            <div class="p-4 h-100 rounded"
+              style="background-color: #fffbeb; border: 1px solid #fde68a; border-left: 5px solid #ffc107;">
+              <h4 class="font-weight-bold mb-3"
+                style="color: #002d5a; font-size: 1.12rem;"><i
+                  class="fa fa-pie-chart mr-2" style="color: #d97706;"></i>
+                Ponderación Global (100 % / 5.0)</h4>
+              <ul class="mb-2"
+                style="font-size: 0.96rem; line-height: 1.75; color: #1e293b; padding-left: 20px;">
+                <li class="mb-1"><strong>Producto / Informe y Tabla (50 % — 2.5
+                    pts):</strong> Cálculos del método de la cuadrícula,
+                  diligenciamiento de la tabla (Luminaria 1 vs. Luminaria 2) y
+                  análisis de la intervención.</li>
+                <li class="mb-0"><strong>Sustentación (50 % — 2.5 pts):</strong>
+                  Argumentación oral, defensa técnica de los resultados y
+                  justificación de controles en SST.</li>
+              </ul>
+              <small class="d-block mt-2 font-weight-bold"
+                style="color: #002d5a;"> Trabajo grupal (máximo 2 personas) con
+                registro individual en la evaluación/sustentación según
+                corresponda. </small>
+            </div>
+          </div>
+        </div>
+        <!-- TABLA DE RÚBRICA DETALLADA -->
+        <h4 class="font-weight-bold mb-3"
+          style="color: #002d5a; font-size: 1.15rem;"><i
+            class="fa fa-table mr-2" style="color: #002d5a;"></i> Matriz de
+          Criterios y Niveles de Desempeño</h4>
+        <div class="table-responsive mb-4">
+          <table class="table table-bordered align-middle mb-0"
+            style="border: 2px solid #002d5a; font-size: 0.92rem; line-height: 1.55;">
+            <thead>
+              <tr
+                style="background-color: #002d5a; color: #ffffff; font-weight: bold;">
+                <th class="py-3 px-3 text-center"
+                  style="width: 19%; border: 1px solid #cbd5e1;">Criterio, RAA y
+                  Peso</th>
+                <th class="py-3 px-3 text-center"
+                  style="width: 20.25%; background-color: #15803d; color: #ffffff; border: 1px solid #cbd5e1;">
+                  Sobresaliente<br><span
+                    style="font-size: 0.8rem; font-weight: normal;">(4.5 –
+                    5.0)</span></th>
+                <th class="py-3 px-3 text-center"
+                  style="width: 20.25%; background-color: #1d4ed8; color: #ffffff; border: 1px solid #cbd5e1;">
+                  Satisfactorio<br><span
+                    style="font-size: 0.8rem; font-weight: normal;">(3.5 –
+                    4.4)</span></th>
+                <th class="py-3 px-3 text-center"
+                  style="width: 20.25%; background-color: #ffc107; color: #0f172a; border: 1px solid #cbd5e1;">
+                  Básico / En Proceso<br><span
+                    style="font-size: 0.8rem; font-weight: normal;">(2.5 –
+                    3.4)</span></th>
+                <th class="py-3 px-3 text-center"
+                  style="width: 20.25%; background-color: #b91c1c; color: #ffffff; border: 1px solid #cbd5e1;">
+                  Insuficiente<br><span
+                    style="font-size: 0.8rem; font-weight: normal;">(0.0 –
+                    2.4)</span></th>
+              </tr>
+            </thead>
+            <tbody><!-- BLOQUE 1: INFORME, CÁLCULOS Y TABLA (50%) -->
+              <tr style="background-color: #e2e8f0;">
+                <td class="py-2 px-3 font-weight-bold"
+                  style="color: #002d5a; border: 1px solid #cbd5e1; font-size: 0.95rem;"
+                  colspan="5">PARTE I — INFORME, CÁLCULOS Y TABLA DE RESULTADOS
+                  (50 % DE LA NOTA FINAL)</td>
+              </tr>
+              <tr style="background-color: #ffffff;">
+                <td class="p-3 font-weight-bold"
+                  style="color: #002d5a; border: 1px solid #cbd5e1;">1.
+                  Evaluación del Riesgo por Método de la Cuadrícula (K, PC, PR,
+                  E<sub>prom</sub>, E<sub>min</sub>, Uniformidad)<br><span
+                    class="badge badge-dark mt-1"
+                    style="background-color: #002d5a;">RAA2</span> <span
+                    class="badge text-dark mt-1"
+                    style="background-color: #ffc107;">25 % (1.25 pts)</span>
+                </td>
+                <td class="p-3" style="border: 1px solid #cbd5e1;">Aplica con
+                  precisión la metodología de la cuadrícula para la oficina (15
+                  m × 22 m, altura de montaje 4 m). Calcula exactamente
+                  <em>K</em>, <em>PC</em>, <em>E<sub>prom</sub></em>,
+                  <em>E<sub>min</sub></em> y Uniformidad
+                  (<em>E<sub>min</sub>/E<sub>prom</sub></em>) y completa toda la
+                  tabla para Luminaria 1 y Luminaria 2.</td>
+                <td class="p-3" style="border: 1px solid #cbd5e1;">Aplica
+                  correctamente la metodología y completa la tabla en ambos
+                  muestreos, con ligeras imprecisiones de redondeo o unidades
+                  que no afectan el diagnóstico general.</td>
+                <td class="p-3" style="border: 1px solid #cbd5e1;">Presenta
+                  errores en alguna fórmula (<em>K</em>, <em>PC</em>,
+                  <em>E<sub>prom</sub></em> o Uniformidad), omite celdas de la
+                  tabla o el cálculo es incompleto en uno de los muestreos.</td>
+                <td class="p-3" style="border: 1px solid #cbd5e1;">No aplica la
+                  metodología de la cuadrícula o la tabla de resultados carece
+                  de los indicadores básicos en ambos muestreos.</td>
+              </tr>
+              <tr style="background-color: #f8fafc;">
+                <td class="p-3 font-weight-bold"
+                  style="color: #002d5a; border: 1px solid #cbd5e1;">2. Análisis
+                  de Efectos en Trabajadores e Identificación de Intervención
+                  (Luminaria 1 vs. 2)<br><span class="badge badge-dark mt-1"
+                    style="background-color: #002d5a;">RAA1 • RAA3</span> <span
+                    class="badge text-dark mt-1"
+                    style="background-color: #ffc107;">25 % (1.25 pts)</span>
+                </td>
+                <td class="p-3" style="border: 1px solid #cbd5e1;">Analiza con
+                  claridad los efectos de la iluminación deficiente o
+                  disuniforme sobre los trabajadores, contrasta Luminaria 1 vs.
+                  Luminaria 2 y formula controles coherentes (fuente, medio y
+                  persona) para prevenir fatiga visual, errores y accidentes.
+                </td>
+                <td class="p-3" style="border: 1px solid #cbd5e1;">Identifica
+                  los efectos sobre los trabajadores y compara el cambio de
+                  luminaria, formulando medidas de control pertinentes aunque
+                  con menor detalle en fuente/medio/persona.</td>
+                <td class="p-3" style="border: 1px solid #cbd5e1;">Describe los
+                  cambios numéricos entre luminarias, pero el análisis de
+                  efectos en el trabajador o la propuesta de control es
+                  superficial o parcial.</td>
+                <td class="p-3" style="border: 1px solid #cbd5e1;">No analiza
+                  los efectos de la iluminación en los puestos de trabajo ni
+                  plantea medidas de control o intervención coherentes.</td>
+              </tr>
+              <!-- BLOQUE 2: SUSTENTACIÓN (50%) -->
+              <tr style="background-color: #e2e8f0;">
+                <td class="py-2 px-3 font-weight-bold"
+                  style="color: #002d5a; border: 1px solid #cbd5e1; font-size: 0.95rem;"
+                  colspan="5">PARTE II — SUSTENTACIÓN ORAL / DEFENSA TÉCNICA (50
+                  % DE LA NOTA FINAL)</td>
+              </tr>
+              <tr style="background-color: #ffffff;">
+                <td class="p-3 font-weight-bold"
+                  style="color: #002d5a; border: 1px solid #cbd5e1;">3. Defensa
+                  Metodológica y Evaluación del Riesgo en la
+                  Sustentación<br><span class="badge badge-dark mt-1"
+                    style="background-color: #002d5a;">RAA2</span> <span
+                    class="badge text-dark mt-1"
+                    style="background-color: #ffc107;">25 % (1.25 pts)</span>
+                </td>
+                <td class="p-3" style="border: 1px solid #cbd5e1;">Explica con
+                  fluidez y dominio cómo obtuvo <em>K</em>, <em>PC</em> vs.
+                  <em>PR</em>, <em>E<sub>prom</sub></em>,
+                  <em>E<sub>min</sub></em> y Uniformidad; no depende de leer el
+                  trabajo y responde con solidez a las preguntas técnicas del
+                  docente.</td>
+                <td class="p-3" style="border: 1px solid #cbd5e1;">Explica
+                  adecuadamente los indicadores y el procedimiento del método de
+                  la cuadrícula, apoyándose puntualmente en su informe y
+                  respondiendo la mayoría de preguntas.</td>
+                <td class="p-3" style="border: 1px solid #cbd5e1;">Lee gran
+                  parte de su respuesta o muestra dudas al sustentar el cálculo
+                  de <em>K</em>, <em>PC</em>, la coincidencia <em>PC/PR</em> o
+                  la uniformidad.</td>
+                <td class="p-3" style="border: 1px solid #cbd5e1;">No sustenta
+                  los cálculos ni el procedimiento aplicado en el caso práctico
+                  durante la defensa oral.</td>
+              </tr>
+              <tr style="background-color: #f8fafc;">
+                <td class="p-3 font-weight-bold"
+                  style="color: #002d5a; border: 1px solid #cbd5e1;">4.
+                  Justificación de Controles, Prevención y Criterio en
+                  SST<br><span class="badge badge-dark mt-1"
+                    style="background-color: #002d5a;">RAA1 • RAA3</span> <span
+                    class="badge text-dark mt-1"
+                    style="background-color: #ffc107;">25 % (1.25 pts)</span>
+                </td>
+                <td class="p-3" style="border: 1px solid #cbd5e1;">Argumenta con
+                  criterio de SST el impacto de la intervención (Luminaria 1 vs.
+                  Luminaria 2) en los trabajadores y justifica medidas de
+                  control y prevención en fuente, medio y persona alineadas con
+                  buenas prácticas empresariales.</td>
+                <td class="p-3" style="border: 1px solid #cbd5e1;">Justifica la
+                  efectividad de la intervención y relaciona los hallazgos con
+                  la prevención de riesgos laborales y el confort visual en las
+                  empresas.</td>
+                <td class="p-3" style="border: 1px solid #cbd5e1;">Menciona la
+                  intervención o medidas preventivas de forma genérica, con
+                  débil argumentación sobre los efectos en los trabajadores o
+                  jerarquía de controles.</td>
+                <td class="p-3" style="border: 1px solid #cbd5e1;">No argumenta
+                  el impacto de la intervención ni formula controles preventivos
+                  coherentes durante la sustentación.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <!-- ALERTA DE CONDICIONES DE EVALUACIÓN -->
+        <div class="alert alert-warning shadow-sm p-4 mb-0"
+          style="background-color: #fffbeb; border: 1px solid #fde68a; border-left: 6px solid #002d5a !important; border-radius: 10px; color: #1e293b;"
+          role="alert">
+          <p class="font-weight-bold mb-1"
+            style="color: #002d5a; font-size: 1rem;"><i
+              class="fa fa-info-circle mr-1" style="color: #d97706;"></i> Cierre
+            y Calificación Final</p>
+          <p class="mb-0"
+            style="font-size: 0.96rem; line-height: 1.7; color: #334155;">La
+            nota definitiva de <strong>TD-E3: Intervención en
+              Iluminación</strong> integra el <strong>50 % (hasta 2.5 /
+              5.0)</strong> correspondiente al informe, cálculos y tabla de
+            resultados, más el <strong>50 % (hasta 2.5 / 5.0)</strong>
+            correspondiente a la sustentación, articulando los resultados de
+            aprendizaje <strong>RAA1</strong>, <strong>RAA2</strong> y
+            <strong>RAA3</strong>[cite: 3, 4, 5].</p>
+        </div>
+      </div>
+      <!-- PIE DE PÁGINA ACADÉMICO -->
+      <div class="card-footer py-3 px-4 text-center"
+        style="background: linear-gradient(135deg, #002d5a 0%, #1e3a8a 100%); color: #ffffff; border-top: 4px solid #ffc107;">
+        <div
+          class="d-flex justify-content-between align-items-center flex-wrap small"
+          style="font-size: 0.85rem;"><strong>UNICAMACHO</strong> •
+          Administración en SST <span
+            class="badge text-dark font-weight-bold px-3 py-1 my-1"
+            style="background-color: #ffc107 !important;">Peligros Físicos
+            II</span> Rúbrica TD-E3 — RAA1, RAA2 y RAA3</div>
+      </div>
+    </div>
+  </div>
+</section>
